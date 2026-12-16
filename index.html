@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#060913" />
+
+    <!-- Crawlers and social cards read these from the static HTML, before React runs.
+         The admin panel keeps them in sync through the SEO tab. -->
+    <title>Sufian Ahmed — MERN Developer &amp; Full Stack Engineer</title>
+    <meta
+      name="description"
+      content="MERN developer building fast, playful web apps with React, Node, Express and MongoDB. Available for hire and open to project enquiries."
+    />
+    <meta name="author" content="Sufian Ahmed" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://sufianahmed.dev/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Sufian Ahmed" />
+    <meta property="og:title" content="Sufian Ahmed — MERN Developer &amp; Full Stack Engineer" />
+    <meta
+      property="og:description"
+      content="MERN developer building fast, playful web apps with React, Node, Express and MongoDB."
+    />
+    <meta property="og:url" content="https://sufianahmed.dev/" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+
+    <!-- Fonts: preconnect early, swap so text paints immediately. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      />
+    </noscript>
+
+    <!-- Paints the first screen before the CSS bundle arrives. -->
+    <style>
+      :root { color-scheme: dark; }
+      html { background: #060913; }
+      body { margin: 0; color: #f8fafc; font-family: "IBM Plex Sans", system-ui, sans-serif; }
+      #root { min-height: 100vh; }
+      .boot { display: grid; place-items: center; min-height: 100vh; }
+      .boot span {
+        font-family: Archivo, system-ui, sans-serif;
+        font-weight: 800; font-size: 11vw; letter-spacing: -0.05em; color: #131e36;
+      }
+    </style>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Sufian Ahmed",
+        "jobTitle": "MERN Developer",
+        "url": "https://sufianahmed.dev/",
+        "email": "mailto:sufianahmedch22@gmail.com",
+        "knowsAbout": ["React", "Node.js", "Express", "MongoDB", "Tailwind CSS", "Supabase"]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"><div class="boot"><span>SA</span></div></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

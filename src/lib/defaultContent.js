@@ -1,0 +1,91 @@
+/**
+ * The site renders from this immediately, then swaps in whatever the API
+ * returns. If the backend is asleep the page still works.
+ */
+export const defaultContent = {
+  site: {
+    name: 'Sufian Ahmed',
+    title: 'Sufian Ahmed — MERN Developer & Full Stack Engineer',
+    description:
+      'MERN developer building fast, playful web apps with React, Node, Express and MongoDB. Available for hire and open to project enquiries.',
+    keywords: ['MERN developer', 'React developer', 'Node.js developer', 'full stack developer'],
+    url: 'https://sufianahmed.dev',
+    ogImage: '',
+    locale: 'en_US',
+  },
+  hero: {
+    greeting: 'Available for work',
+    name: 'Sufian Ahmed',
+    role: 'MERN Developer',
+    image: '/images/dev-workspace.jpg',
+    imageAlt: 'Software developer dark workstation with code monitor and warm studio lighting',
+    tagline: 'I build web apps that load fast, feel alive, and ship on time. React and Node, front to back.',
+    ctaPrimary: 'Hire me',
+    ctaSecondary: 'See the work',
+    marquee: ['React', 'Node.js', 'Express', 'MongoDB', 'Tailwind', 'Supabase', 'REST APIs', 'Vite'],
+  },
+  about: {
+    heading: 'What I actually do all day',
+    body: [
+      'I design and build full-stack web applications end to end: the interface people click, the API behind it, and the database underneath. Most of my work lives in the MERN stack — MongoDB, Express, React and Node — because it lets me move quickly without handing a project off between four different people.',
+      'I care about the parts users actually feel. A page that paints in under a second on a mid-range phone. Forms that explain themselves when they break instead of turning red. Interfaces that reward a bit of curiosity rather than punishing it.',
+      'Recent work includes an AI assistant built for Pakistani users and a project tracker that stays responsive once a board holds hundreds of cards. Both are live, and both are linked above so you can click through them rather than take my word for it.',
+    ],
+    facts: [
+      { label: 'Stack', value: 'MongoDB · Express · React · Node' },
+      { label: 'Based in', value: 'Pakistan, working with teams anywhere' },
+      { label: 'Open to', value: 'Full-time roles and freelance projects' },
+    ],
+  },
+  skills: [
+    { name: 'React', group: 'Front end', level: 92 },
+    { name: 'Tailwind CSS', group: 'Front end', level: 90 },
+    { name: 'JavaScript (ES2023)', group: 'Front end', level: 90 },
+    { name: 'Vite', group: 'Front end', level: 82 },
+    { name: 'Node.js', group: 'Back end', level: 88 },
+    { name: 'Express', group: 'Back end', level: 88 },
+    { name: 'MongoDB', group: 'Back end', level: 84 },
+    { name: 'REST API design', group: 'Back end', level: 85 },
+    { name: 'Supabase', group: 'Tools', level: 78 },
+    { name: 'Git & GitHub', group: 'Tools', level: 86 },
+    { name: 'Netlify / Vercel', group: 'Tools', level: 80 },
+    { name: 'Figma to code', group: 'Tools', level: 75 },
+  ],
+  projects: [
+    {
+      id: 'pakistan-ai',
+      title: 'Pakistan AI',
+      blurb: 'An AI assistant built for Pakistani users, with a chat interface that stays readable on slow connections.',
+      role: 'Design and full stack',
+      tags: ['React', 'Node', 'AI API'],
+      url: 'https://pakistan-ai.netlify.app/',
+      repo: '',
+      image: '',
+      video: '',
+      featured: true,
+      year: '2025',
+    },
+    {
+      id: 'taskflow',
+      title: 'TaskFlow',
+      blurb: 'A task and project tracker with drag-to-reorder boards, built to stay fast once a board has hundreds of cards.',
+      role: 'Design and full stack',
+      tags: ['React', 'Express', 'MongoDB'],
+      url: 'https://taskflowrt.netlify.app/',
+      repo: '',
+      image: '',
+      video: '',
+      featured: true,
+      year: '2025',
+    },
+  ],
+  contact: {
+    heading: 'Let\u2019s build something',
+    blurb: 'Tell me what you are making and when you need it. I reply within a day.',
+    email: 'sufianahmedch22@gmail.com',
+    whatsapp: '+923424839629',
+    location: 'Pakistan · remote friendly',
+    availability: 'Open to full-time roles and freelance projects',
+    links: [],
+  },
+};
