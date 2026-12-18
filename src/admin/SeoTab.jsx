@@ -159,7 +159,8 @@ export default function SeoTab({ siteUrl }) {
           ))}
         </ul>
         <p className="mt-4 text-step--1 text-muted">
-          Submit the sitemap once in Google Search Console and Bing Webmaster Tools. After that, Refresh SEO is enough.
+          Submit the sitemap once in Google Search Console and Bing Webmaster Tools. After that, Refresh SEO rebuilds
+          it and tells Bing and Yandex straight away; Google re-reads it on its own schedule.
         </p>
       </Card>
 
